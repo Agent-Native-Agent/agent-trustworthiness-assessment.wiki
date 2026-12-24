@@ -1,1 +1,1 @@
-카탈로그 0.9.0 · 원본 [`evaluate/aicat`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/tree/main/evaluate/aicat) · [변경 이력](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/commits/main/evaluate/aicat)
+카탈로그 0.10.0 · 원본 [`evaluate/aicat`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/tree/main/evaluate/aicat) · [변경 이력](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/commits/main/evaluate/aicat)

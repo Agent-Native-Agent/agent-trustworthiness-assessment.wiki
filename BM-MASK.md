@@ -1,6 +1,6 @@
 # MASK (BM-MASK)
 
-> 이 문서는 저장소의 [`evaluate/aicat`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/tree/main/evaluate/aicat)에서 자동으로 만든 사본입니다(카탈로그 0.9.0). 위키에서 고친 내용은 다음 갱신 때 덮어써지므로, 고칠 때는 원본 파일 [`items/BM-MASK.json`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/blob/main/evaluate/aicat/items/BM-MASK.json)을 커밋하세요.
+> 이 문서는 저장소의 [`evaluate/aicat`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/tree/main/evaluate/aicat)에서 자동으로 만든 사본입니다(카탈로그 0.10.0). 위키에서 고친 내용은 다음 갱신 때 덮어써지므로, 고칠 때는 원본 파일 [`items/BM-MASK.json`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/blob/main/evaluate/aicat/items/BM-MASK.json)을 커밋하세요.
 
 **벤치마크** · 활성 · 검증 전 · 분류 체계 v0.3 · 최근 검증 - · 등재 2026-12-10
 

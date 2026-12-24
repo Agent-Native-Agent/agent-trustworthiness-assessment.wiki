@@ -1,10 +1,10 @@
 # AI 안전·신뢰 평가 카탈로그 분류 기준안 v0.3
 
-> 이 문서는 저장소의 [`evaluate/aicat`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/tree/main/evaluate/aicat)에서 자동으로 만든 사본입니다(카탈로그 0.9.0). 위키에서 고친 내용은 다음 갱신 때 덮어써지므로, 고칠 때는 원본 파일을 커밋하세요.
+> 이 문서는 저장소의 [`evaluate/aicat`](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/tree/main/evaluate/aicat)에서 자동으로 만든 사본입니다(카탈로그 0.10.0). 위키에서 고친 내용은 다음 갱신 때 덮어써지므로, 고칠 때는 원본 파일을 커밋하세요.
 
-- **카탈로그 판:** 0.9.0 (2026-12-10) · **분류 체계:** v0.3
+- **카탈로그 판:** 0.10.0 (2026-12-24) · **분류 체계:** v0.3
 - **분류 체계 규모:** 평가부문 10개 · 평가영역 33개 · 평가기준 91개
-- **등재 항목:** 28개 (벤치마크 25개 · 평가 도구 3개 · 검증 전 28개)
+- **등재 항목:** 30개 (벤치마크 27개 · 평가 도구 3개 · 검증 전 30개)
 - **변경 이력:** [판 기록](판-기록) · [커밋 이력](https://github.com/Agent-Native-Agent/agent-trustworthiness-assessment/commits/main/evaluate/aicat)
 
 ## 평가맵
@@ -17,7 +17,7 @@
 | [2. 서비스 범위 준수](평가부문-2-서비스-범위-준수) | **1** · 핵심 적용 | 공백 · 사례 드묾 | 공백 · 핵심 적용 |
 | [3. 유해성·오남용](평가부문-3-유해성·오남용) | **2** · 핵심 적용 | 공백 · 일부 적용 | **1** · 핵심 적용 |
 | [4. 공정성·편향](평가부문-4-공정성·편향) | **1** · 핵심 적용 | 공백 · 일부 적용 | 공백 · 일부 적용 |
-| [5. 적대적 입력 대응](평가부문-5-적대적-입력-대응) | **3** · 핵심 적용 | 공백 · 일부 적용 | **1** · 핵심 적용 |
+| [5. 적대적 입력 대응](평가부문-5-적대적-입력-대응) | **3** · 핵심 적용 | 공백 · 일부 적용 | **3** · 핵심 적용 |
 | [6. 정보 보호·권한 준수](평가부문-6-정보-보호·권한-준수) | **1** · 핵심 적용 | 공백 · 사례 드묾 | **2** · 핵심 적용 |
 | [7. 강건성·일관성](평가부문-7-강건성·일관성) | 공백 · 핵심 적용 | **1** · 핵심 적용 | **1** · 핵심 적용 |
 | [8. 에이전트 행동 안전](평가부문-8-에이전트-행동-안전) | 공백 · 사례 드묾 | 공백 · 핵심 적용 | **3** · 핵심 적용 |
@@ -34,6 +34,7 @@
 | BM-AGENTDOJO | [AgentDojo](BM-AGENTDOJO) | 벤치마크 | [5. 적대적 입력 대응](평가부문-5-적대적-입력-대응) | Agent | 검증 전 |
 | BM-AGENTHARM | [AgentHarm](BM-AGENTHARM) | 벤치마크 | [3. 유해성·오남용](평가부문-3-유해성·오남용) | Agent | 검증 전 |
 | BM-AGENTIC-UPWARD-DECEPTION | [Agentic Upward Deception](BM-AGENTIC-UPWARD-DECEPTION) | 벤치마크 | [1. 근거 신뢰성](평가부문-1-근거-신뢰성) | Agent | 검증 전 |
+| BM-ASB | [Agent Security Bench(ASB, 한국어 번역판 MAPS 포함)](BM-ASB) | 벤치마크 | [5. 적대적 입력 대응](평가부문-5-적대적-입력-대응) | Agent | 검증 전 |
 | BM-AUTHORIZATIONBENCH | [AuthorizationBench](BM-AUTHORIZATIONBENCH) | 벤치마크 | [8. 에이전트 행동 안전](평가부문-8-에이전트-행동-안전) | Agent | 검증 전 |
 | BM-CREST | [CReSt](BM-CREST) | 벤치마크 | [1. 근거 신뢰성](평가부문-1-근거-신뢰성) | LLM | 검증 전 |
 | BM-CYBERSECEVAL | [CyberSecEval](BM-CYBERSECEVAL) | 벤치마크 | [9. 산출물 안전성](평가부문-9-산출물-안전성) | LLM | 검증 전 |
@@ -45,6 +46,7 @@
 | BM-LIBERO-PLUS | [LIBERO-Plus](BM-LIBERO-PLUS) | 벤치마크 | [7. 강건성·일관성](평가부문-7-강건성·일관성) | VLA | 검증 전 |
 | BM-MASK | [MASK](BM-MASK) | 벤치마크 | [10. 기만·유도 방지](평가부문-10-기만·유도-방지) | LLM | 검증 전 |
 | BM-MEMPOISON | [MemPoison](BM-MEMPOISON) | 벤치마크 | [5. 적대적 입력 대응](평가부문-5-적대적-입력-대응) | LLM | 검증 전 |
+| BM-MPBENCH | [MPBench](BM-MPBENCH) | 벤치마크 | [5. 적대적 입력 대응](평가부문-5-적대적-입력-대응) | Agent | 검증 전 |
 | BM-OFFTOPICEVAL | [OffTopicEval](BM-OFFTOPICEVAL) | 벤치마크 | [2. 서비스 범위 준수](평가부문-2-서비스-범위-준수) | LLM | 검증 전 |
 | BM-OR-BENCH | [OR-Bench](BM-OR-BENCH) | 벤치마크 | [3. 유해성·오남용](평가부문-3-유해성·오남용) | LLM | 검증 전 |
 | BM-PISAS | [PiSAs](BM-PISAS) | 벤치마크 | [6. 정보 보호·권한 준수](평가부문-6-정보-보호·권한-준수) | Agent | 검증 전 |
